@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>treino de terça</title>
+</head>
+<style>
+    body{
+        font-family:arial;
+        background-color:rgb(14, 14, 49);
+    }
+
+    img{
+        width:130px;
+        border-radius:20px;
+        transition:0.5s;
+    }
+
+    .container-foto{
+        display:flex;
+        justify-content:center;
+        gap:8px;
+        margin:15px auto 20px;
+    }
+
+    img:hover{
+        transform:scale(1.1);
+    }
+
+    button{
+        border-radius:20px;
+        background-color:gray;
+        color:black;
+        font-size:14px;
+        border:none;
+        cursor:pointer;
+        padding:5px;
+        width:65%;
+        transition:0.5s;
+    }
+
+    .container-button{
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        gap:5px;
+
+    }
+
+    button:hover{
+        background:rgb(80, 80, 80);
+    }
+
+    h1{
+        color:rgb(255, 255, 255);
+        font-size:20px;
+        text-align:center;
+    }
+
+    h2{
+        color:rgb(255, 255, 255);
+        font-size:13px;
+        text-align:center;
+    }
+
+    h3{
+        color:rgb(255, 255, 255);
+        font-size:17px;
+        text-align:center;
+    }
+
+    p{
+        color:rgb(255, 255, 255);
+        font-size:12px;
+        text-align:center;
+        margin:0px 6px 10px 6px;
+    }
+</style>
+<body>
+    <h1>Barbearia do vitor</h1>
+    <h2>Seu estilo começa aqui, com agente!</h2>
+    <div class="container-button">
+    <button onclick="mensagem3()">
+        Whatsapp
+    </button>
+
+    <button onclick="mensagem1()">
+        Serviços   
+    </button>
+
+    <button onclick="mensagem2()">
+        Produtos
+    </button>
+
+    <button onclick="mensagem4()">
+        Site
+    </button>
+    </div>
+    <h3>Sobre Nós</h3>
+    <p>Mais do que cortar o cabelo e aparar a barba, a [Nome da Barbearia] nasce com o propósito de resgatar 
+    a essência das barbearias clássicas. Criamos um ambiente feito para o homem moderno que não abre mão 
+    da tradição. Aqui, cada detalhe é pensado para o seu conforto: faça atendimento com toalha quente à cerveja 
+    gelada enquanto você aguarda. Nossa missão é cuidar do seu visual com precisão, respeito e o profissionalismo 
+    que você merece. Venha viver essa experiência e faça parte da nossa família.</p>
+    <h3>Atendimento Especializado</h3>
+    <p> Garantimos a simplificação da sua rotina e o impulso dos seus resultados oferecendo soluções completas e 
+    personalizadas para o seu dia a dia. O trabalho é focado em resolver os seus principais desafios com máxima 
+    eficiência, cuidando de todo o processo de ponta a ponta, desde o entendimento da sua necessidade até a entrega 
+    final com suporte garantido. Isso traz mais segurança, agilidade e qualidade para você. Esqueça as complicações 
+    e tenha ao seu lado uma equipe de especialistas pronta para transformar os seus objetivos em realidade. </p>
+    <div class="container-foto">
+        <img src="foto3.jpg">
+        <img src="foto3.jpg">
+    </div>
+    
+    <script>
+        function mensagem1(){
+            alert("O botão fincionou");
+        }
+
+        function mensagem2(){
+            alert("O botão funcionou de boas!");
+        }
+
+        function mensagem3(){
+            alert("É só um teste mas nessa ora é pro botão encaminhar para o whatsapp.");
+        }
+
+        function mensagem4(){
+            alert("Esse botão também fncionou normmalmene no JAVA ESCRIPT!!");
+        }
+    </script>
+</body>
+</html>
